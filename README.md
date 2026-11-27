@@ -1,4 +1,4 @@
-EcoSort - Beginner Friendly Python Project
+EcoSort
 
 Files:
 - main.py: menu and program features
@@ -14,9 +14,6 @@ How to run:
 1. Open this folder in VS Code.
 2. Open the terminal in this folder (the folder containing main.py).
 3. Run: python main.py
-
-How to run tests:
-python -m unittest discover -s tests -v
 
 Menu options 1-5 pause until Enter is pressed. Option 6 exits.
 This beginner version uses simple loops, if/else statements, dictionaries,
